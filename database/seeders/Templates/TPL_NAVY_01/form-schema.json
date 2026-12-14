@@ -1,0 +1,296 @@
+{
+    "sections": [
+        {
+            "key": "pasangan",
+            "label": "Data Mempelai",
+            "fields": [
+                {
+                    "key": "pasangan.pria.nama_lengkap",
+                    "label": "Nama lengkap mempelai pria",
+                    "type": "text",
+                    "required": true,
+                    "default": "Budi Santoso",
+                    "minLength": 2,
+                    "maxLength": 40
+                },
+                {
+                    "key": "pasangan.pria.nama_panggilan",
+                    "label": "Nama panggilan mempelai pria",
+                    "type": "text",
+                    "required": true,
+                    "default": "Budi",
+                    "minLength": 1,
+                    "maxLength": 16,
+                    "hint": "Tampil di cover"
+                },
+                {
+                    "key": "pasangan.pria.ayah",
+                    "label": "Nama ayah mempelai pria",
+                    "type": "text",
+                    "required": true,
+                    "default": "Bapak Yohanes",
+                    "maxLength": 40
+                },
+                {
+                    "key": "pasangan.pria.ibu",
+                    "label": "Nama ibu mempelai pria",
+                    "type": "text",
+                    "required": true,
+                    "default": "Ibu Maria",
+                    "maxLength": 40
+                },
+                {
+                    "key": "pasangan.wanita.nama_lengkap",
+                    "label": "Nama lengkap mempelai wanita",
+                    "type": "text",
+                    "required": true,
+                    "default": "Rina Wijaya",
+                    "minLength": 2,
+                    "maxLength": 40
+                },
+                {
+                    "key": "pasangan.wanita.nama_panggilan",
+                    "label": "Nama panggilan mempelai wanita",
+                    "type": "text",
+                    "required": true,
+                    "default": "Rina",
+                    "minLength": 1,
+                    "maxLength": 16,
+                    "hint": "Tampil di cover"
+                },
+                {
+                    "key": "pasangan.wanita.ayah",
+                    "label": "Nama ayah mempelai wanita",
+                    "type": "text",
+                    "required": true,
+                    "default": "Bapak Petrus",
+                    "maxLength": 40
+                },
+                {
+                    "key": "pasangan.wanita.ibu",
+                    "label": "Nama ibu mempelai wanita",
+                    "type": "text",
+                    "required": true,
+                    "default": "Ibu Agnes",
+                    "maxLength": 40
+                }
+            ]
+        },
+        {
+            "key": "acara",
+            "label": "Data Acara",
+            "fields": [
+                {
+                    "key": "acara.jenis",
+                    "label": "Jenis acara",
+                    "type": "select",
+                    "required": true,
+                    "default": "pemberkatan_pernikahan",
+                    "options": [
+                        { "value": "walimatul_urs", "label": "Walimatul 'Urs" },
+                        {
+                            "value": "pemberkatan_pernikahan",
+                            "label": "Pemberkatan Pernikahan"
+                        },
+                        {
+                            "value": "pernikahan_adat",
+                            "label": "Pernikahan Adat"
+                        },
+                        { "value": "lainnya", "label": "Lainnya" }
+                    ]
+                },
+                {
+                    "key": "acara.tanggal",
+                    "label": "Tanggal acara",
+                    "type": "date",
+                    "required": true,
+                    "default": "2026-12-12"
+                },
+                {
+                    "key": "acara.jam_akad",
+                    "label": "Jam akad / pemberkatan",
+                    "type": "time",
+                    "required": true,
+                    "default": "09:00"
+                },
+                {
+                    "key": "acara.jam_resepsi",
+                    "label": "Jam resepsi",
+                    "type": "time",
+                    "required": true,
+                    "default": "11:30",
+                    "hint": "Harus setelah jam akad"
+                },
+                {
+                    "key": "acara.zona_waktu",
+                    "label": "Zona waktu",
+                    "type": "select",
+                    "required": true,
+                    "default": "WIB",
+                    "options": [
+                        { "value": "WIB", "label": "WIB" },
+                        { "value": "WITA", "label": "WITA" },
+                        { "value": "WIT", "label": "WIT" }
+                    ]
+                },
+                {
+                    "key": "acara.lokasi",
+                    "label": "Lokasi acara",
+                    "type": "text",
+                    "required": true,
+                    "default": "Gedung Serbaguna, Jl. Contoh No. 1",
+                    "minLength": 1,
+                    "maxLength": 40
+                },
+                {
+                    "key": "acara.save_the_date",
+                    "label": "Tanggal Save The Date",
+                    "type": "date",
+                    "required": false,
+                    "default": "2026-12-12",
+                    "hint": "Kosongkan jika tidak memakai tag Save The Date"
+                }
+            ]
+        },
+        {
+            "key": "teks",
+            "label": "Teks Undangan",
+            "description": "Bisa diubah sesuai kebutuhan. Kosongkan untuk memakai teks standar.",
+            "fields": [
+                {
+                    "key": "teks.salam_pembuka",
+                    "label": "Salam pembuka",
+                    "type": "text",
+                    "required": false,
+                    "default": "Assalamu'alaikum Warohmatullahi Wabarokatuh",
+                    "max_length": 80
+                },
+                {
+                    "key": "teks.kalimat_pembuka",
+                    "label": "Kalimat pembuka",
+                    "type": "textarea",
+                    "required": false,
+                    "default": "Dengan Rahmat Allah Subhanahu Wata'ala, kami bermaksud menyelenggarakan acara walimatul 'Urs Putra-Putri kami:",
+                    "max_length": 300
+                },
+                {
+                    "key": "teks.kalimat_sebelum_tanggal",
+                    "label": "Kalimat sebelum tanggal",
+                    "type": "text",
+                    "required": false,
+                    "default": "Yang InsyaAllah akan dilaksanakan pada:",
+                    "max_length": 80
+                },
+                {
+                    "key": "teks.kalimat_penutup",
+                    "label": "Kalimat penutup",
+                    "type": "textarea",
+                    "required": false,
+                    "default": "Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara berkenan hadir untuk memberikan doa restu kepada kedua mempelai.",
+                    "max_length": 300
+                },
+                {
+                    "key": "teks.kalimat_terima_kasih",
+                    "label": "Kalimat terima kasih",
+                    "type": "text",
+                    "required": false,
+                    "default": "Atas kehadiran dan doa restunya, kami ucapkan terima kasih.",
+                    "max_length": 150
+                },
+                {
+                    "key": "teks.label_akad",
+                    "label": "Label akad",
+                    "type": "text",
+                    "required": false,
+                    "default": "Akad Nikah",
+                    "max_length": 30
+                },
+                {
+                    "key": "teks.label_resepsi",
+                    "label": "Label resepsi",
+                    "type": "text",
+                    "required": false,
+                    "default": "Resepsi",
+                    "max_length": 30
+                },
+                {
+                    "key": "teks.label_lokasi",
+                    "label": "Label lokasi",
+                    "type": "text",
+                    "required": false,
+                    "default": "Lokasi Acara",
+                    "max_length": 30
+                },
+                {
+                    "key": "teks.judul_cover",
+                    "label": "Judul cover",
+                    "type": "text",
+                    "required": false,
+                    "default": "Undangan Pernikahan",
+                    "max_length": 40
+                },
+                {
+                    "key": "teks.judul_save_the_date",
+                    "label": "Judul Save The Date",
+                    "type": "text",
+                    "required": false,
+                    "default": "Save The Date",
+                    "max_length": 40
+                },
+                {
+                    "key": "teks.catatan_maaf",
+                    "label": "Catatan maaf",
+                    "type": "text",
+                    "required": false,
+                    "default": "Mohon maaf jika terdapat kesalahan penulisan nama atau gelar",
+                    "max_length": 150
+                }
+            ]
+        },
+        {
+            "key": "visual",
+            "label": "Visual",
+            "fields": [
+                {
+                    "key": "visual.ilustrasi_pasangan_variant",
+                    "label": "Ilustrasi pasangan",
+                    "type": "select",
+                    "required": true,
+                    "default": "netral",
+                    "options": [
+                        { "value": "netral", "label": "Netral" },
+                        { "value": "berhijab", "label": "Berhijab" }
+                    ]
+                },
+                {
+                    "key": "visual.tampilkan_ilustrasi_pasangan",
+                    "label": "Tampilkan ilustrasi pasangan",
+                    "type": "boolean",
+                    "default": true
+                },
+                {
+                    "key": "visual.tampilkan_inisial_ks",
+                    "label": "Tampilkan monogram inisial",
+                    "type": "boolean",
+                    "default": true
+                },
+                {
+                    "key": "visual.inisial",
+                    "label": "Inisial monogram",
+                    "type": "text",
+                    "derived": true,
+                    "rule": "huruf pertama nama_panggilan pria + wanita, kapital",
+                    "default": "BR"
+                },
+                {
+                    "key": "visual.tampilkan_basmalah",
+                    "label": "Tampilkan basmalah",
+                    "type": "boolean",
+                    "derived": true,
+                    "rule": "true jika agama_adat == islam",
+                    "default": false
+                }
+            ]
+        }
+    ]
+}
